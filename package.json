@@ -1,0 +1,19 @@
+{
+  "name": "pankaj-jyoti-sports-academy-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pankaj Jyoti Sports Academy — backend API + Admin Panel (Cloudflare Worker + D1)",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "secret": "wrangler secret put ADMIN_PASSWORD",
+    "db:create": "wrangler d1 create pankaj-jyoti-db",
+    "db:migrate:local": "wrangler d1 migrations apply pankaj-jyoti-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply pankaj-jyoti-db --remote",
+    "db:seed:local": "wrangler d1 execute pankaj-jyoti-db --local --file=./seed.sql",
+    "db:seed:remote": "wrangler d1 execute pankaj-jyoti-db --remote --file=./seed.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

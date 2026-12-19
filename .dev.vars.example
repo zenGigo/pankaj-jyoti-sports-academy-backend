@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local dev ONLY. Never commit .dev.vars.
+# This is the admin password for local development. Choose your own value.
+# Production uses the Cloudflare secret instead:
+#   npx wrangler secret put ADMIN_PASSWORD
+ADMIN_PASSWORD=

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Pankaj Jyoti Sports Academy — Admin Panel</title>
+<link rel="icon" href="/assets/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Source+Sans+3:wght@400;600;700;900&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <img class="logo" src="/assets/logo.png" alt="Pankaj Jyoti Sports Academy crest" />
+    <div class="brand">
+      <h1 id="adminBrand">Pankaj Jyoti Sports Academy</h1>
+      <p>Admin Panel — Milkar Khelo · Milkar Jeeto</p>
+    </div>
+    <nav class="main"><a href="/admin">Admin</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="admin">
+    <div class="wrap narrow">
+      <h2>Admin Panel</h2>
+      <p class="lead">For academy staff only. Login to edit the website, manage students, admissions, fees, tournaments and gallery.</p>
+
+      <div class="box" id="adminLoginCard">
+        <form id="adminLogin" class="form">
+          <label><span>Admin Password</span><input id="adminPass" type="password" autocomplete="current-password" required /></label>
+          <button class="btn btn-maroon" type="submit">Login to Admin Panel</button>
+          <p class="err" id="adminErr" hidden>Wrong password. Please try again.</p>
+          <p class="muted">First login uses the password set with the <code>ADMIN_PASSWORD</code> Cloudflare secret (see the backend README). Change it in Settings after login.</p>
+        </form>
+      </div>
+
+      <div id="adminPanel" hidden>
+        <div class="admin-head">
+          <strong>Admin Panel</strong>
+          <button id="logoutBtn" class="btn btn-sm" type="button">Logout</button>
+        </div>
+        <div class="admin-tabs" id="adminTabs"></div>
+        <div id="adminPanes"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Pankaj Jyoti Sports Academy</strong> — Milkar Khelo, Milkar Jeeto</p>
+    <p class="muted">Admin panel is served by the backend only. The public website lives on the frontend project.</p>
+  </div>
+</footer>
+
+<script src="/admin.js"></script>
+</body>
+</html>
