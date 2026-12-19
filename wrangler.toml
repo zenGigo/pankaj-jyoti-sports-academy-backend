@@ -3,14 +3,14 @@
 # After `npx wrangler d1 create pankaj-jyoti-db`, paste the database_id it
 # prints into the [[d1_databases]] block below (replace PASTE_DATABASE_ID_HERE).
 
-name = "pankaj-jyoti-sports-academy-backend"
+name = "pjsabackend"
 compatibility_date = "2025-07-18"
 main = "src/index.js"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "pankaj-jyoti-db"
-database_id = "PASTE_DATABASE_ID_HERE"
+database_id = "89b28612-c0d9-45a5-ba0a-1c6e2c8e002a"
 
 [assets]
 directory = "./public"
